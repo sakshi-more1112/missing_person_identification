@@ -1,0 +1,17 @@
+{
+    "python train_model.py": {
+        "age": ""
+    },
+    "kalyani": {
+        "age": "20"
+    },
+    "sakshi": {
+        "age": "22"
+    },
+    "isha": {
+        "age": "21"
+    },
+    "ISha": {
+        "age": "21"
+    }
+}
